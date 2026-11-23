@@ -13,6 +13,10 @@
   <Project Path="04_Herbarium_Console/04_Herbarium_Console.csproj" Id="4bad262a-26ac-43b2-9ae8-592387cc9032" />
   <Project Path="04_Static_Average/04_Static_Average.csproj" Id="1b9306b4-a787-4093-8a70-df194068c596" />
   <Project Path="05_CinemaTicket/05_CinemaTicket.csproj" Id="cf128323-8b76-417f-b222-1adbd7df5ce5" />
+  <Project Path="06_ReferenceTypes/06_ReferenceTypes.csproj" Id="2893dc41-4b4d-4a68-afc5-7ed3c15b8a6a" />
+  <Project Path="07_CallByReference/07_CallByReference.csproj" Id="cbebefa5-bd2b-4560-bb78-c6481a211a2f" />
+  <Project Path="08_ParseString/08_ParseString.csproj" Id="995fe623-2fa0-4f2d-ae6e-9bf115b1d979" />
+  <Project Path="09_Enumerations/09_Enumerations.csproj" Id="25f5dc65-4d70-4e8e-a630-28ca1b1c9afb" />
   <Project Path="FarmLib/FarmLib.csproj" Id="4032416e-a7ae-4567-837c-32f198a73571" />
   <Project Path="HUE2/HUE2.csproj" />
   <Project Path="HUE_2/HUE_2.csproj" Id="0a604739-bfd8-4c0a-8962-1631f4f3ccb3" />
