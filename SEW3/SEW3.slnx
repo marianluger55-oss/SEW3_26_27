@@ -17,6 +17,7 @@
   <Project Path="07_CallByReference/07_CallByReference.csproj" Id="cbebefa5-bd2b-4560-bb78-c6481a211a2f" />
   <Project Path="08_ParseString/08_ParseString.csproj" Id="995fe623-2fa0-4f2d-ae6e-9bf115b1d979" />
   <Project Path="09_Enumerations/09_Enumerations.csproj" Id="25f5dc65-4d70-4e8e-a630-28ca1b1c9afb" />
+  <Project Path="10_Faculty/10_Faculty.csproj" Id="b79dc38c-ef13-4c17-b1b8-c705d7c6a1c9" />
   <Project Path="FarmLib/FarmLib.csproj" Id="4032416e-a7ae-4567-837c-32f198a73571" />
   <Project Path="HUE2/HUE2.csproj" />
   <Project Path="HUE_2/HUE_2.csproj" Id="0a604739-bfd8-4c0a-8962-1631f4f3ccb3" />
